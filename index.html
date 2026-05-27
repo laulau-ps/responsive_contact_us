@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Design Semântico</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contact-container">
+        <div class="content-wrapper">
+            
+            <!-- Seção de Informações de Contato -->
+            <section class="info-section">
+                <address class="contact-detail">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="info-text">
+                        <h3>Endereço</h3>
+                        <p>Surkhet, NP12</p>
+                        <p>Birendranagar 06</p>
+                    </div>
+                </address>
+
+                <address class="contact-detail">
+                    <i class="fas fa-phone-alt"></i>
+                    <div class="info-text">
+                        <h3>Telefone</h3>
+                        <p>+0098 9893 5647</p>
+                        <p>+0096 3434 5678</p>
+                    </div>
+                </address>
+
+                <address class="contact-detail">
+                    <i class="fas fa-envelope"></i>
+                    <div class="info-text">
+                        <h3>E-mail</h3>
+                        <p>codinglab@gmail.com</p>
+                        <p>info.codinglab@gmail.com</p>
+                    </div>
+                </address>
+            </section>
+
+            <!-- Seção do Formulário -->
+            <section class="form-section">
+                <header>
+                    <h2 class="title">Envie uma mensagem</h2>
+                    <p>Se você tiver alguma dúvida ou projeto em mente, sinta-se à vontade para entrar em contato. Será um prazer ajudar.</p>
+                </header>
+
+                <form action="#">
+                    <div class="input-group">
+                        <label for="name" class="sr-only">Nome</label>
+                        <input type="text" id="name" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email" class="sr-only">E-mail</label>
+                        <input type="email" id="email" placeholder="Seu e-mail" required>
+                    </div>
+
+                    <div class="input-group textarea">
+                        <label for="message" class="sr-only">Mensagem</label>
+                        <textarea id="message" placeholder="Sua mensagem" required></textarea>
+                    </div>
+
+                    <div class="form-action">
+                        <button type="submit" class="send-btn">Enviar Agora</button>
+                    </div>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>
